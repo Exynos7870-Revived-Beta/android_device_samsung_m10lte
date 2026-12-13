@@ -1,0 +1,35 @@
+//
+// Copyright (C) 2026 samsungexynos7870
+//
+
+cc_binary_host {
+    name: "dtbhtoolExynos_m10lte",
+    shared_libs: [
+        "libdtbimg_m10lte",
+    ],
+    static_libs: [
+        "libfdt",
+    ],
+    srcs: [
+        "mkdtbimg.c",
+    ],
+    local_include_dirs: [
+        "include",
+        "libdtbimg",
+    ],
+}
+
+cc_library {
+    name: "libdtbimg_m10lte",
+    host_supported: true,
+    srcs: [
+        "dtbimg.c",
+    ],
+    static_libs: [
+        "libfdt",
+    ],
+    local_include_dirs: [
+        "include",
+        "libdtbimg",
+    ],
+}
