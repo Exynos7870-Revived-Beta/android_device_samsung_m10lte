@@ -20,7 +20,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 
 # Inherit some common TWRP stuff
-$(call inherit-product, vendor/twrp/config/common.mk)
+$(call inherit-product, vendor/pb/config/common.mk)
 
 PRODUCT_RELEASE_NAME := m10lte
 
@@ -29,7 +29,7 @@ PRODUCT_HOST_PACKAGES += dtbhtoolExynos
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := m10lte
-PRODUCT_NAME := twrp_m10lte
+PRODUCT_NAME := pb_m10lte
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := Samsung Galaxy M10
 PRODUCT_MANUFACTURER := samsung
