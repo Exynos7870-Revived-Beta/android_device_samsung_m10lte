@@ -1,6 +1,6 @@
-# TWRP for the Samsung Galaxy J6
+# TWRP for the Samsung Galaxy M10
 
-TWRP device tree for Samsung Galaxy J6 (`m10lte`), based on the TWRP AOSP 12.1 manifest.
+TWRP device tree for Samsung Galaxy M10 (`m10lte`, Exynos 7870), based on Android 12.1.
 
 ## Build
 ```bash
