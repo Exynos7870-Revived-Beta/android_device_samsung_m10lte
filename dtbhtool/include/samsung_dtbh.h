@@ -21,7 +21,7 @@
 
 #define DTBH_MAGIC         "DTBH"
 #define DTBH_VERSION       2
-#define DTBH_MODEL         "J6 LTE"
+#define DTBH_MODEL         "M10 LTE"
 #define DTBH_PLATFORM      "android"
 #define DTBH_SUBTYPE       "samsung"
 #define DTBH_PLATFORM_CODE 0x000050a6
