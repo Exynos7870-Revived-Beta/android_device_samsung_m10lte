@@ -1,6 +1,5 @@
 #
-# Copyright (C) 2017 The Android Open Source Project
-# Copyright (C) 2026 samsungexynos7870
+# Copyright (C) 2019 The LineageOS Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -17,6 +16,8 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),j6lte)
-include $(call all-subdir-makefiles,$(LOCAL_PATH))
+ifeq ($(TARGET_DEVICE),m10lte)
+
+include $(call all-makefiles-under,$(LOCAL_PATH))
+
 endif
